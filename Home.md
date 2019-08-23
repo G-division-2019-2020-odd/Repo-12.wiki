@@ -1,3 +1,5 @@
+[marks card](10th marks card 001.jpg)
+
 # # Welcome to the Repo-12 wiki!
 # Heading 1
 # Pavan K
