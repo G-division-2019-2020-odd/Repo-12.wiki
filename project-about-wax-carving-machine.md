@@ -5,3 +5,4 @@
 ## [https://www.youtube.com/watch?v=nHnNo07DyyE](https://www.youtube.com/watch?v=nHnNo07DyyE)
 
 # image of wax carving machine
+![https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/maxresdefault.jpg](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/maxresdefault.jpg)
