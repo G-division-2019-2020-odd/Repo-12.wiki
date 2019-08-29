@@ -1,8 +1,5 @@
-#  What is wax carving machine?
-##  It is a machine used for the shapping of wax using tools usually associated with machining,rotary tools,saws files and burins or gravers
+# B] ABSTRACT
+## NEED OF THE PRODUCT
+* The beauty of carving wax for casting is that you can start with as little or as many wax sculpting tools as you like, and still create something that is unique and completely handcrafted. Once you’ve meticulously shaped and filed a block of wax into the beginnings of a jewellery design, there’s nothing quite as satisfying as seeing your designs take shape in the casting process.
 
-#  How to prepare wax carving machine?
-## [https://www.youtube.com/watch?v=nHnNo07DyyE](https://www.youtube.com/watch?v=nHnNo07DyyE)
-
-# image of wax carving machine
-![https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/maxresdefault.jpg](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/maxresdefault.jpg)
+## MERITS OF THE WAX CARVING MACHINE
