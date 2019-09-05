@@ -8,5 +8,19 @@
 
 4.Users:For Industrial Purposes
 
-|Slno.|Questions Such AS|This questions help to design to|
-|-----|-----------------|--------------------------------|
+|Slno.| Questions | Answers | Objective | Constraints | Function |
+|-----|-----------|---------|-----------|-------------|----------|
+|1|What is Storing capacity of wax?|2kg| |yes| |
+|2|what is size of the machine?|2*2| |yes| |
+|3|what is weight of the machine?|4kg|yes| | |
+|4|what is cost of the machine?|<4000| |yes| |
+|5|what are the kinds of carving wax?|shapes|yes| | |
+|6|How many models should it prepare simultaneously?|1|yes| | |
+|7|What should be the kind of wax?|>smooth<hard|yes| | |
+|8|Should it be a user friendly?|yes|yes| | |
+|9|What is the source of energy?|electricity|yes| | |
+|10|What should be the size of model?|<15cm| |yes| |
+|11|Should it show the notification about quantity of wax and completation of model?|yes| | |yes|
+|12|Weather machine should be moveable?|yes|yes| | |
+|13|How machine can be controlled?|fixed patterns| |yes| | |
+         
