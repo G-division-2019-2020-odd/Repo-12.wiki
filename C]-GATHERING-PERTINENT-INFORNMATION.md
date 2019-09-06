@@ -28,6 +28,8 @@ To carve wax, the proper size and shape of block or tube is chosen, in the prefe
 ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/lubricants.png)
 
 5. Spiro blade(Important tool)
+![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/Spiro%20blade.png)
+
 6. Saw,Iron boxes And some different Shaping tools(Like Bracelet,Rings,etc.,)
 7. Prank shaft with variety of blades
 8. Variety of knifes(Double ended,single ended,etc.,)
