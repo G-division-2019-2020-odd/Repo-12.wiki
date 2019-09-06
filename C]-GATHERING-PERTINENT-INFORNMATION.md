@@ -32,9 +32,15 @@ To carve wax, the proper size and shape of block or tube is chosen, in the prefe
 
 6. Saw,Iron boxes And some different Shaping tools(Like Bracelet,Rings,etc.,)
 7. Prank shaft with variety of blades
+
+![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/guage%20tools.png)
+
 8. Variety of knifes(Double ended,single ended,etc.,)
 9. Divider and some hand made wax tools(For shaping purpose)
 10. Heavy gauge cutting needles
+
+
+
 11. Some solutions for Polishing wax
 12. Some materials for making attachment between two wax
 13. Eye protection
