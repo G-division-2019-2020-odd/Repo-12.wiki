@@ -21,7 +21,7 @@
 |9|What is the source of energy?|electricity|yes| | |
 |10|What should be the size of model?|<15cm| |yes| |
 |11|Should it show the notification about quantity of wax?|yes| | |yes|
-|12|Weather machine should be moveable?|yes|yes| | |
+|12|Weather machine should be moveable?|yes mannual|yes| | |
 |13|How machine can be controlled?|fixed patterns| |yes| | |
 |14|Should it show notification after completion of model?|yes| | |yes|
 
