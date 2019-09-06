@@ -12,9 +12,9 @@
 |-----|-----------|---------|-----------|-------------|----------|
 |1|What is Storing capacity of wax?|2kg| |yes| |
 |2|what is size of the machine?|2*2| |yes| |
-|3|what is weight of the machine?|4kg|yes| | |
+|3|what is weight of the machine?|As less as possible|yes| | |
 |4|what is cost of the machine?|<4000| |yes| |
-|5|what are the kinds of carving wax?|shapes|yes| | |
+|5|what you mainly want to prepare using this machine?|shapes|yes| | |
 |6|How many models should it prepare simultaneously?|1|yes| | |
 |7|What should be the kind of wax?|>smooth<hard|yes| | |
 |8|Should it be a user friendly?|yes|yes| | |
