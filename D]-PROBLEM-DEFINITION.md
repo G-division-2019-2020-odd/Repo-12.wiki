@@ -20,8 +20,9 @@
 |8|Should it be a user friendly?|yes|yes| | |
 |9|What is the source of energy?|electricity|yes| | |
 |10|What should be the size of model?|<15cm| |yes| |
-|11|Should it show the notification about quantity of wax and completation of model?|yes| | |yes|
+|11|Should it show the notification about quantity of wax?|yes| | |yes|
 |12|Weather machine should be moveable?|yes|yes| | |
 |13|How machine can be controlled?|fixed patterns| |yes| | |
+|14|Should it show notification after completion of model?|yes| | |yes|
 
          
