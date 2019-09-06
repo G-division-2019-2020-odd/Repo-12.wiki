@@ -10,6 +10,7 @@ To carve wax, the proper size and shape of block or tube is chosen, in the prefe
 ![pic of wax carved models](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/download%20(4).jpg)
 ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/hqdefault.jpg)
 ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/LostWaxRing.jpg)
+![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/images.jpg)
 
 # Tools required for wax carving based on DIY projects
 
