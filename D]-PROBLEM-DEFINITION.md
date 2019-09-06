@@ -23,4 +23,5 @@
 |11|Should it show the notification about quantity of wax and completation of model?|yes| | |yes|
 |12|Weather machine should be moveable?|yes|yes| | |
 |13|How machine can be controlled?|fixed patterns| |yes| | |
+
          
