@@ -24,6 +24,9 @@ To carve wax, the proper size and shape of block or tube is chosen, in the prefe
 3. Alcohol lamps(Denaturated alcohol)
 ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/Screenshot%20(4).png)
 4. Aluminium foil or Cooking spray(Used as lubricant)
+
+![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/lubricants.png)
+
 5. Spiro blade(Important tool)
 6. Saw,Iron boxes And some different Shaping tools(Like Bracelet,Rings,etc.,)
 7. Prank shaft with variety of blades
