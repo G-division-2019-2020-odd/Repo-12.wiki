@@ -22,7 +22,7 @@
 |10|What should be the size of model?|less than 15 cm| |yes| |
 |11|Should it show the notification about quantity of wax?|yes| | |yes|
 |12|Weather machine should be movable?|yes manual|yes| | |
-|13|How machine can be controlled?|fixed patterns| | | |yes|
+|13|How machine can be controlled?|fixed patterns| | |yes|
 |14|Should it show notification after completion of model?|yes| | |yes|
 
          
