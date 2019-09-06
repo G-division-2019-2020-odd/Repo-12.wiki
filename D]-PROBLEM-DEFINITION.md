@@ -12,7 +12,7 @@
 |-----|-----------|---------|-----------|-------------|----------|
 |1|What is Storing capacity of wax?|2 kg| |yes| |
 |2|what is size of the machine?|2*2 feet| |yes| |
-|3|what is weight of the machine?|As less as possible|yes| | |
+|3|what is weight of the machine?|less than 2 kg |yes| | |
 |4|what is cost of the machine?|less than 4000 Rs| |yes| |
 |5|what you mainly want to prepare using this machine?|shapes|yes| | |
 |6|How many models should it prepare simultaneously?|1|yes| | |
