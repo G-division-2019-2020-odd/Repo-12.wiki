@@ -6,7 +6,7 @@
 
 3.Clients:   Prof.Raghu Raj Adi
 
-4.Users:   For Domestic Purposes
+4.Users:   For Industrial Purpose
 
 |Slno.| Questions | Answers | Objective | Constraints | Function |
 |-----|-----------|---------|-----------|-------------|----------|
