@@ -31,6 +31,9 @@ To carve wax, the proper size and shape of block or tube is chosen, in the prefe
 ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/Spiro%20blade.png)
 
 6. Saw,Iron boxes And some different Shaping tools(Like Bracelet,Rings,etc.,)
+
+![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/iron%20box.png)
+
 7. Prank shaft with variety of blades
 
 ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/guage%20tools.png)
