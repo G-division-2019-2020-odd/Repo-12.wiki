@@ -16,7 +16,7 @@
 |4|what is cost of the machine?|less than 4000 Rs| |yes| |
 |5|what you mainly want to prepare using this machine?|shapes|yes| | |
 |6|How many models should it prepare simultaneously?|1|yes| | |
-|7|What should be the kind of wax?|>smooth<hard|yes| | |
+|7|What should be the kind of wax?|not much smooth nor hard|yes| | |
 |8|Should it be a user friendly?|yes|yes| | |
 |9|What is the source of energy?|electricity|yes| | |
 |10|What should be the size of model?|less than 15 cm| |yes| |
