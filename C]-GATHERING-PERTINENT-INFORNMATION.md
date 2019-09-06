@@ -30,6 +30,9 @@ To carve wax, the proper size and shape of block or tube is chosen, in the prefe
 8. Variety of knifes(Double ended,single ended,etc.,)
 9. Divider and some hand made wax tools(For shaping purpose)
 10. Heavy gauge cutting needles
+11. Some solutions for Polishing wax
+12. Some materials for making attachment between two wax
+13. Eye protection
 
  
 
