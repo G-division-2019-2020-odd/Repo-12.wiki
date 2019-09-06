@@ -1,4 +1,4 @@
-## INTRODUCTION:
+* ## INTRODUCTION:
    
 Wax carving is the shaping of wax using tools usually associated with machining: rotary tools, saws, files and burins or gravers. Actual knives can be used and most certainly are, but the hardness of the material is such that they are not the ideal tool, generally.
 
@@ -19,16 +19,16 @@ To carve wax, the proper size and shape of block or tube is chosen, in the prefe
 ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/download%20(1).jpg)
 
 ## HEAT SOURCES
-|1.|Electric wax pan|
-2.Battery operator wax pan
-3.Alcohol lamps(Denaturated alcohol)
-4.Aluminium foil or Cooking spray(Used as lubricant)
-5.Spiro blade(Important tool)
-6.Saw,Iron boxes And some different Shaping tools(Like Bracelet,Rings,etc.,)
-7.Prank shaft with variety of blades
-8.Variety of knifes(Double ended,single ended,etc.,)
-9.Divider and some hand made wax tools(For shaping purpose)
-10.Heavy gauge cutting needles
+1. Electric wax pan
+2. Battery operator wax pan
+3. Alcohol lamps(Denaturated alcohol)
+4. Aluminium foil or Cooking spray(Used as lubricant)
+5. Spiro blade(Important tool)
+6. Saw,Iron boxes And some different Shaping tools(Like Bracelet,Rings,etc.,)
+7. Prank shaft with variety of blades
+8. Variety of knifes(Double ended,single ended,etc.,)
+9. Divider and some hand made wax tools(For shaping purpose)
+10. Heavy gauge cutting needles
 11
  
 
