@@ -13,7 +13,7 @@
 |1|What is Storing capacity of wax?|2 kg| |yes| |
 |2|what is size of the machine?|2*2*2 feet| |yes| |
 |3|what is cost of the machine?|less than 4000 Rs| |yes| |
-|4|what you mainly want to prepare using this machine?|shapes|yes| | |
+|4|what should the wax carving machine be able to carve?|Different shapes provided by the user|yes| | |
 |5|How many models should it prepare simultaneously?|1|yes| | |
 |6|What should be the kind of wax?|not much smooth nor hard|yes| | |
 |7|Should it be a user friendly?|yes|yes| | |
