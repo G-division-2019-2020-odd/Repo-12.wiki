@@ -29,6 +29,7 @@ To carve wax, the proper size and shape of block or tube is chosen, in the prefe
 
 # 2. Battery operator wax pan
 ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/battery%20operated%20wax%20pen.jpg)
+![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/battery%20operated%20wax%20pen.jpg1.jpg)
 
 ### 1. BEAD THREAD & JEWELRY WAX DESIGN PEN PERFECT END THREAD BURNER DESIGN & REPAIR BATTERY OPERATED PEN for WAX WORK - BEADING THREAD REPAIR
 ### 2. The ultimate tool for bead stringers and wax design work. Thread Burner is perfect for stopping frayed ends of thread on embellishments, peyote stitch, or anywhere raw ends need to be eliminated. Cuts and cauterizes! Fact is that the tip heats to red hot at the touch of a button and melts synthetic threads so that they don’t unravel.
