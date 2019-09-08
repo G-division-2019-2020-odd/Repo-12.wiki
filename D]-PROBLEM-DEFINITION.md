@@ -89,3 +89,6 @@ Design a wax carving machine for the client which must be safe, portable, user- 
 |   2   | Notification if any errors occur |
 |   3   | Automatic stops or gives notification after completion of carving of wax |
 |   4   | Cleaning and collecting of waste wax |
+
+# Problem definition version 1.3
+ Design a wax carving machine for the user that can be controlled on by using mobile or pc, should show notification if error occurs and should intimate after compilation of carving of model given by the user and it should be able to collect wasted wax after or while carving and have to store it and it can be used for different purpose. 
