@@ -133,6 +133,7 @@ Photodiode’s series resistor voltage drop < Threshold voltage = Opamp output i
 When Opamp's output is high the LED at the Opamp output terminal turns ON (Indicating the detection of Object).
 
 * 60 or 30 RPM DC geared motor
+   ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/download%20(9).jpg)
 
 60RPM Centre Shaft Economy Series DC Motor is high quality low cost DC geared motor. It has steel gears and pinions to ensure longer life and better wear and tear properties. The gears are fixed on hardened steel spindles polished to a mirror finish. The output shaft rotates in a plastic bushing. The whole assembly is covered with a plastic ring. Gearbox is sealed and lubricated with lithium grease and require no maintenance. The motor is screwed to the gear box from inside.
 Although motor gives 60 RPM at 12V but motor runs smoothly from 4V to 12V and gives wide range of RPM, and torque. Tables below gives fairly good idea of the motor’s performance in terms of RPM and no load current as a function of voltage and stall torque, stall current as a function of voltage.
