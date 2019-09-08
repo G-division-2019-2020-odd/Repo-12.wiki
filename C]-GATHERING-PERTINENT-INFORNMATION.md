@@ -213,6 +213,8 @@ Since it coverts rotary or linear motion by the operator into a change in resist
 
 * Breadboard 
 
+  ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/download%20(3).jpg)
+
 A breadboard is a solderless device for temporary prototype with electronics and test circuit designs. Most electronic components in electronic circuits can be interconnected by inserting their leads or terminals into the holes and then making connections through wires where appropriate. The breadboard has strips of metal underneath the board and connect the holes on the top of the board. The metal strips are laid out as shown below. Note that the top and bottom rows of holes are connected horizontally and split in the middle while the remaining holes are connected vertically.
 
 
