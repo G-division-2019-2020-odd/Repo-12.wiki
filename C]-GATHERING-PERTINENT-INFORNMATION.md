@@ -286,7 +286,7 @@ Jumper wires are simply wires that have connector pins at each end, allowing the
 
 * 7805 IC
 
-   
+   ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/ic.jpg)
 
 A voltage regulator IC maintains the output voltage at a constant value. 7805 IC, a member of 78xx series of fixed linear voltage regulators used to maintain such fluctuations, is a popular voltage regulator integrated circuit (IC). The xx in 78xx indicates the output voltage it provides.
 
