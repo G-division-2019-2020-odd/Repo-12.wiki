@@ -19,5 +19,6 @@
 | 7 | Do you want the machine to collect waste particles automatically ? | yes | Objective | 
 | 8 | Should the machine be user friendly ? | Yes | Objective |  
 | 9 | Would you like to control the machine even through your mobile applications ? | Yes, that would be a cool feature | Function
-| 10 | Do you need any notification/indication for the errors during carving process | Yes | Function |
-| 11 | Do you wan't the machine to turn off automatically as soon as the work is done ? | Yes | Function |   
+| 10 | How many models should machine prepare at a time ? | 1 | Objective |
+| 11 | Do you need any notification/indication for the errors during carving process ? | Yes | Function |
+| 12 | Do you wan't the machine to turn off automatically as soon as the work is done ? | Yes | Function |   
