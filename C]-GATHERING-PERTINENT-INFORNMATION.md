@@ -279,6 +279,8 @@ The 28BYJ-48 stepper motor consumes high current and hence, we will need to use 
 
 * Jumper wire
 
+   ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/jpw.jpg)
+
 Jumper wires are simply wires that have connector pins at each end, allowing them to be used to connect two points to each other without soldering. Jumper wires are typically used with breadboards and other prototyping tools in order to make it easy to change a circuit as needed
 
 
