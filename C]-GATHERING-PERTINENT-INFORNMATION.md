@@ -170,6 +170,8 @@ Specifications
 
 * 2 Channel relay module
 
+  ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/download%20(2).jpg)
+
 A relay is defined as an electrically operated switch; their main use is controlling circuits by a low-power signal or when several circuits must be controlled by one signal. The first relay was used in long distance telegraph circuits as amplifiers, basically they repeated the signal they received from one circuit, and transmitted it into a different one, they were also used in early computers to perform logical operations.
 
  The Arduino relay module is designed for a wide range for micro controllers  such as the Arduino board, AVR, PIC, ARM, with digital outputs. This module incorporates 2 relays. The following forms the relay system:
