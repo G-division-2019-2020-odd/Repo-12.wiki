@@ -269,6 +269,7 @@ Rated voltage ： 5VDC Number of Phase 4 Speed Variation Ratio 1/64 Stride Angle
 
 * Stepper motor driver module ULN2003
 
+   ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/Stepper%20motor%20driver%201.jpg)
 
 The ULN2003 is one of the most common motor driver ICs that houses an array of 7 Darlington transistor pairs, each capable of driving loads up to 500mA and 50V. Basically, a Darlington pair is a pair of transistors, where the second transistor amplifies the output current of the first transistor. The ULN2003 IC is needed to drive the motor with an Arduino, but they come in convenient and cheap driver boards that are readily available complete with indicator LEDs. So it’s better to grab one of these rather than breadboarding the IC itself.
 
