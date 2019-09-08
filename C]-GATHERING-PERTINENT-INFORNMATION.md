@@ -211,9 +211,59 @@ The value of the resistance can be changed from zero to a defined upper limit, b
 Since it coverts rotary or linear motion by the operator into a change in resistance(hence a change in electric parameter), it can be called an electro-mechanical transducer. They are passive in nature, therefore dissipate power rather than supplying power to the circuit.
 
 
-* Breadboard 440 pts
+* Breadboard 
 
 A breadboard is a solderless device for temporary prototype with electronics and test circuit designs. Most electronic components in electronic circuits can be interconnected by inserting their leads or terminals into the holes and then making connections through wires where appropriate. The breadboard has strips of metal underneath the board and connect the holes on the top of the board. The metal strips are laid out as shown below. Note that the top and bottom rows of holes are connected horizontally and split in the middle while the remaining holes are connected vertically.
+
+
+* Single strand wire
+
+Single Strand Wire also called solid wire is useful for wiring breadboards and provides mechanical ruggedness to connections done using it. The wire is PVC coated to provide it electrical insulation. The wire can withstand current up to 1 Ampere and is available in different colours.
+
+
+* Toy servo SG90
+
+ Features
+
+•	Operating Voltage is +5V typically
+
+•	Torque: 2.5kg/cm
+
+•	Operating speed is 0.1s/60°
+
+•	Gear Type: Plastic
+
+•	Rotation : 0°-180°
+
+•	Weight of motor : 9gm
+
+•	Package includes gear horns and screws
+
+
+Applications
+
+•	Used as actuators in many robots like Biped Robot, Hexapod, robotic arm etc..
+
+•	Commonly used for steering system in RC toys
+
+•	Robots where position control is required without feedback
+
+•	Less weight hence used in multi DOF robots like humanoid robots
+
+
+* Stepper motor 28BYJ48 5 Volts
+
+
+The 28BYJ-48 stepper motor is a commonly used stepper motor, which converts electrical pulses into discrete mechanical rotation. Why is the name stepper used, you may ask. That is because when electrical signals are applied, the stepper motor rotates in accurate and fixed angle increments known as steps. The motor consists of 4 coils that make a ring around the rotor. These coils are known as the stator, as they are stationary and static. Each coil is rated at +5V, making it easy to control with any microcontroller, such as an Arduino.
+
+Rated voltage ： 5VDC Number of Phase 4 Speed Variation Ratio 1/64 Stride Angle 5.625° /64 Frequency 100Hz DC resistance 50Ω±7%(25℃) Idle In-traction Frequency > 600Hz Idle Out-traction Frequency > 1000Hz In-traction Torque >34.3mN.m(120Hz) Self-positioning Torque >34.3mN.m Friction torque 600-1200 gf.cm Pull in torque 300 gf.cm Insulated resistance >10MΩ(500V) Insulated electricity power 600VAC/1mA/1s Insulation grade A Rise in Temperature 
+
+
+* Stepper motor driver module ULN2003
+
+
+
+
 
 
 
