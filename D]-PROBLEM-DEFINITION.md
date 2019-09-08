@@ -21,4 +21,6 @@
 | 9 | Would you like to control the machine even through your mobile applications ? | Yes, that would be a cool feature | Function
 | 10 | How many models should machine prepare at a time ? | 1 | Objective |
 | 11 | Do you need any notification/indication for the errors during carving process ? | Yes | Function |
-| 12 | Do you wan't the machine to turn off automatically as soon as the work is done ? | Yes | Function |   
+| 12 | Do you wan't the machine to turn off automatically as soon as the work is done ? | Yes | Function |
+| 13 | Would you like to reuse waste wax particles collected by the machine ? | Yes,we would like to reuse them | Objective | 
+| 14 | What is the age of person who is gonna handle the machine ? | Above 18 years | Constraint |  
