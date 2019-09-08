@@ -95,6 +95,8 @@ Pin Configuration
 | GND | Power Supply Ground | 
 | OUT | Active High Output |
 
+  ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/IR-Sensor-Module-Pinout_1.png)
+
 IR Sensor Module Features
 
 •5VDC Operating voltage
