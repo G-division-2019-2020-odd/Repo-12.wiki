@@ -1,4 +1,5 @@
-![](github.com/G-division-2019-2020-odd/Repo-12/blob/master/ic.jpg)* ## INTRODUCTION:
+# INTRODUCTION:
+![](github.com/G-division-2019-2020-odd/Repo-12/blob/master/ic.jpg)
    
 Wax carving is the shaping of wax using tools usually associated with machining: rotary tools, saws, files and burins or gravers. Actual knives can be used and most certainly are, but the hardness of the material is such that they are not the ideal tool, generally.
 
@@ -8,30 +9,45 @@ To carve wax, the proper size and shape of block or tube is chosen, in the prefe
 
 # Some pictures of wax carved models done in DIY projects
 ![pic of wax carved models](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/download%20(4).jpg)
-![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/hqdefault.jpg)
 ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/LostWaxRing.jpg)
 ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/images.jpg)
 ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/download.jpg)
 ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/images%20(1).jpg)
 
 # Tools required for wax carving based on DIY projects
-[tools](https://www.gesswein.com/c-105-wax-carving-tools.aspx)
+[TOOLS](https://www.gesswein.com/c-105-wax-carving-tools.aspx)
 ## HEAT SOURCES
-1. Electric wax pan
-2. Battery operator wax pan
-3. Alcohol lamps(Denaturated alcohol)
+
+## 1. Electric wax pen
+### 1. Electric knife you can work at temperatures 50 ℃ to 200 ℃ with button,
+### 2. Electric carving wax knife is more efficient than other wax metal knife.
+### 3. It’s significant advantage is the long use time
+### 4. The LED visual control button makes the operating more conveniently
+### 5. The working temperature can be kept even after power off.
+
+## 2. Battery operator wax pan
+### 1. BEAD THREAD & JEWELRY WAX DESIGN PEN PERFECT END THREAD BURNER DESIGN & REPAIR BATTERY OPERATED PEN for WAX WORK - BEADING THREAD REPAIR
+### 2. The ultimate tool for bead stringers and wax design work. Thread Burner is perfect for stopping frayed ends of thread on embellishments, peyote stitch, or anywhere raw ends need to be eliminated. Cuts and cauterizes! Fact is that the tip heats to red hot at the touch of a button and melts synthetic threads so that they don’t unravel.
+### 3. Tool is ideal for both wax working and bead working on threads, pen is the ultimate cordless wax tool. A fine tipped, battery operated wax pen for design and modeling on wax. Wax tool is Lightweight, Plastic Body is powered by one AA battery.
+### 4. Instant heat up to 850°F with finger pressure control makes it ideal for design work, wax sprue work, or for everyday bench jobs. Form beads and details, whisk away flares or spray and repair floaters and accidents. The tip is specially designed to transfer wax to models. In Bead work it is perfect for stopping frayed ends of thread on embellishments, peyote stitch, or anywhere raw ends need to be eliminated. Cuts and cauterizes! Fact is that the tip heats to red hot at the touch of a button and melts synthetic threads so that they don’t unravel.
+
+## 3. Alcohol lamps(Denaturated alcohol)
 ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/Screenshot%20(4).png)
-4. Aluminium foil or Cooking spray(Used as lubricant)
+## 4. Aluminium foil or Cooking spray(Used as lubricant)
 
 ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/lubricants.png)
 
-5. Spiro blade(Important tool)
+## 5. Spiro blade(Important tool)
 ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/Spiro%20blade.png)
 
-6. Saw,Iron boxes And some different Shaping tools(Like Bracelet,Rings,etc.,)
+## 6. Saw,Milter boxes And some different Shaping tools(Like Bracelet,Rings,etc.,)
 
 ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/iron%20box.png)
-![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/shaping%20tools.png)
+
+### Slice wax bars, rods and ring tubes into tablets that have perfectly straight and parallel walls or tapered sides.
+### The ring tube is firmly held in place inside the box so there is no strain on the hand. A stop-lock feature enables multiple tablets to be cut to the same thickness. The rugged steel sawblade allows virtually effortless cutting of tubes and leaves a smooth finish.
+### Consists of extruded aluminum miter box, 6"L x 2"W, steel back saw and stop-lock.
+
 
 7. Prank shaft with variety of blades
 
