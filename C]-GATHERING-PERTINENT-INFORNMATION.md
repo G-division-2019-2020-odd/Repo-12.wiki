@@ -62,6 +62,8 @@ To carve wax, the proper size and shape of block or tube is chosen, in the prefe
 
   ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/Arduino%20board.jpg)
 
+  ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/Arduino.png)
+
   Micro controller AT mega 2560
 
 1. Operating Voltage 5V  
