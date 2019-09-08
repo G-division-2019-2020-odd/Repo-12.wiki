@@ -12,6 +12,8 @@
 |------|----------|--------|-----------------------------------|
 | 1 | What should the wax carving machine be able to carve ? | Different shapes/designs provided by the user | Objective |
 | 2 | What should be the area/size of the machine ? | 2 * 2 * 2 Feet | Constraint |
-| 3 | What should be the source of energy for the machine ? | Electricity | Objective |
-| 4 | Do you need any battery backup for machine ? | Yes,we do need that | Objective | 
-| 5 |       
+| 3 | What would be your budget for the construction of machine ? | Rs 4000 | Constraint |
+| 4 | What should be the source of energy for the machine ? | Electricity | Objective |
+| 5 | Do you need any battery backup for machine ? | Yes,we do need that | Objective | 
+| 6 | Do you want a storage space for the wax within the machine ? | Yes | Objective | 
+| 7 | Do you want the machine to collect waste particles automatically ? | yes | Objective |     
