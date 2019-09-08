@@ -220,6 +220,8 @@ A breadboard is a solderless device for temporary prototype with electronics and
 
 * Single strand wire
 
+   
+
 Single Strand Wire also called solid wire is useful for wiring breadboards and provides mechanical ruggedness to connections done using it. The wire is PVC coated to provide it electrical insulation. The wire can withstand current up to 1 Ampere and is available in different colours.
 
 
