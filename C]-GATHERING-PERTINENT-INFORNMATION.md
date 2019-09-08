@@ -171,21 +171,32 @@ Specifications
 * 2 Channel relay module
 
 A relay is defined as an electrically operated switch; their main use is controlling circuits by a low-power signal or when several circuits must be controlled by one signal. The first relay was used in long distance telegraph circuits as amplifiers, basically they repeated the signal they received from one circuit, and transmitted it into a different one, they were also used in early computers to perform logical operations.
+
  The Arduino relay module is designed for a wide range for micro controllers  such as the Arduino board, AVR, PIC, ARM, with digital outputs. This module incorporates 2 relays. The following forms the relay system:
+
 	 Input: Vcc, connected to the 5V current on the Arduino Board, GND, connected to the ground and 2 digital inputs. (In1 & In2
-	Output: The 2 channel relay module could be considered like a series switches: 2 normally Open (NO), 2 normally closed (NC) and 2 common Pins (COM). 
+
+	Output: The 2 channel relay module could be considered like a series switches: 2 normally Open (NO), 2 normally closed (NC) and 2 common Pins (COM).
+ 
 
  Features:
 
-The 2-Channel Relay Module includes the following features:
-Number of Relays	2
-Control Signal	TTL Level
-Rated Load	7A/240VAC 10A/125VAC 10A/28VDC
-Contact Action Time	10ms/5ms
-Interface Board	5V 2-Channel Relay interface board, and each one need 15-20mA Driver Current.
-Equipment	•   Equipped with high-current relay, AC250V 10A; DC30V 10A
-•   Indication LED's for Relay output status.
-Supported Microcontrollers	Standard interface that can be controlled directly by microcontroller (Arduino, 8051, AVR, PIC, DSP, ARM, ARM, MSP430, TTL logic)
+
+Number of Relays = 2
+
+Control Signal = TTL Level
+
+Rated Load = 7A/240VAC 10A/125VAC 10A/28VDC
+
+Contact Action Time = 10ms/5ms
+
+Interface Board = 5V 2-Channel Relay interface board, and each one need 15-20mA Driver Current.
+
+Equipment = •   Equipped with high-current relay, AC250V 10A; DC30V 10A
+            •   Indication LED's for Relay output status.
+
+Supported Microcontrollers = Standard interface that can be controlled directly by microcontroller (Arduino, 8051, AVR, 
+                             PIC, DSP, ARM, ARM, MSP430, TTL logic)
 
 
 
