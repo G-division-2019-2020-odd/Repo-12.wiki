@@ -32,10 +32,14 @@ To carve wax, the proper size and shape of block or tube is chosen, in the prefe
 ### 4. Instant heat up to 850°F with finger pressure control makes it ideal for design work, wax sprue work, or for everyday bench jobs. Form beads and details, whisk away flares or spray and repair floaters and accidents. The tip is specially designed to transfer wax to models. In Bead work it is perfect for stopping frayed ends of thread on embellishments, peyote stitch, or anywhere raw ends need to be eliminated. Cuts and cauterizes! Fact is that the tip heats to red hot at the touch of a button and melts synthetic threads so that they don’t unravel.
 
 ## 3. Alcohol lamps(Denaturated alcohol)
-![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/Screenshot%20(4).png)
-## 4. Aluminium foil or Cooking spray(Used as lubricant)
+### 1. Alcohol Burner Lamp:150mL alcohol burner for use with science experiments requiring a low heat source.
+### 2. 5 Replacement Wicks &One Funnel : Provide 5 free replacement 6inch Wicks and one funnel to add alcohol, easy to use.
+### 3. Quality and Safety:Made of Lead-free glass, thick anti-slip design, wear-resistant, stable and safe.
+### 4. Product Contains:1*150mL Alcohol Burner, 5* Wicks, 1* Funnel.
 
-![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/lubricants.png)
+
+## 4. Aluminium foil 
+### Aluminium foil has a shiny side and a matte side. The shiny side is produced when the aluminium is rolled during the final pass. It is difficult to produce rollers with a gap fine enough to cope with the foil gauge, therefore, for the final pass, two sheets are rolled at the same time, doubling the thickness of the gauge at entry to the rollers. When the sheets are later separated, the inside surface is dull, and the outside surface is shiny. This difference in the finish has led to the perception that favouring a side has an effect when cooking. While many believe (wrongly) that the different properties keep heat out when wrapped with the shiny finish facing out, and keep heat in with the shiny finish facing inwards, the actual difference is imperceptible without instrumentation. Increased reflectivity decreases both absorption and emission of radiation. Foil may have a non-stick coating on only one side.[10] The reflectivity of bright aluminium foil is 88% while dull embossed foil is about 80
 
 ## 5. Spiro blade(Important tool)
 ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/Spiro%20blade.png)
