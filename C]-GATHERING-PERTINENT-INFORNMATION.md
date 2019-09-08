@@ -203,6 +203,8 @@ Supported Microcontrollers = Standard interface that can be controlled directly 
 
 * Potentiometer 10k
 
+   ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/images%20(2).jpg)
+
 The potentiometers or the “pots”, as it is commonly known in the electric circles, is a three terminal variable resistor. Out of its three terminals, two of them are fixed and one  is a varying (linear / rotary) terminal.
 The value of the resistance can be changed from zero to a defined upper limit, by just manually sliding the contact over a resistive strip.  As the resistance changes, the current through the circuit changes and hence according to the ohms law, the voltage across the resistive material also changes.
 
