@@ -77,4 +77,15 @@
 |   2   | Cost of machine should not exceed more than 4000 Rs |
 |   3   | The one who gonna operate this age should be 18+ |
 |   4   | Dimension of machine should be in 2 * 2 * 2(lbh) feet | 
-|   5   | 
+|   5   | Size of model that machine carves should be in nearly 10 * 4 * 3(lbh) cm |
+
+# Problem definition 1.2
+Design a wax carving machine for the client which must be safe, portable, user- friendly and Aesthetic looking.The machine cost should not exceed Rs. 4000, Weight of machine should not exceed 2-3 kg , The one should be 18+ in their age to use that machine, Dimension of machine should be in limit of 2 * 2 * 2 in feet , Size of model that it carves should not exceed in size of 10 * 4 * 3 in cm.
+
+# 1.3 Identify the functions:-
+| slno. | Functions |
+|-------|-----------|
+|   1   | Can be controlled by mobile or pc |
+|   2   | Notification if any errors occur |
+|   3   | Automatic stops or gives notification after completion of carving of wax |
+|   4   | Cleaning and collecting of waste wax |
