@@ -228,6 +228,8 @@ Single Strand Wire also called solid wire is useful for wiring breadboards and p
 
 * Toy servo SG90
 
+  ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/toy.jpg)
+
  Features
 
 •	Operating Voltage is +5V typically
