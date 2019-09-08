@@ -19,7 +19,7 @@ To carve wax, the proper size and shape of block or tube is chosen, in the prefe
 ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/download%20(1).jpg)
 
 ## HEAT SOURCES
-1. Electric wax pan
+1. Electric wax pen
 2. Battery operator wax pan
 3. Alcohol lamps(Denaturated alcohol)
 ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/Screenshot%20(4).png)
