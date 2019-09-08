@@ -69,3 +69,12 @@
 | Portable |   0  |    0    |       0       |   *****  |       1      |         1        |   2   |
 | Long lasting | 0 |   0    |       0       |    0     |     *****    |         1        |   1   |
 | Aesthetic looking | 0 | 0 |       0       |    0     |       0      |       *****      |    0  |
+
+# 1.2. Identify the constraints
+| slno. | Constraints |
+|-------|-------------|
+|   1   | Weight of machine should not exceed 2-3 kg |
+|   2   | Cost of machine should not exceed more than 4000 Rs |
+|   3   | The one who gonna operate this age should be 18+ |
+|   4   | Dimension of machine should be in 2 * 2 * 2(lbh) feet | 
+|   5   | 
