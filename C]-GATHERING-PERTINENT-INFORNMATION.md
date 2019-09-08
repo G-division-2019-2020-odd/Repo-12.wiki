@@ -19,7 +19,7 @@ To carve wax, the proper size and shape of block or tube is chosen, in the prefe
 ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/download%20(1).jpg)
 
 ## HEAT SOURCES
-1. Electric wax pen
+1. Electric wax pan
 2. Battery operator wax pan
 3. Alcohol lamps(Denaturated alcohol)
 ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/Screenshot%20(4).png)
@@ -51,7 +51,7 @@ To carve wax, the proper size and shape of block or tube is chosen, in the prefe
 
   Some Information About 'Arduino Starter Kit'
 
-1. Arduino Mega 2560
+*  Arduino Mega 2560
     
   The Arduino Mega2560 is a microcontroller board based on the ATmega2560. It has 54 digital input/output pins (of which
   15 can be used as PWM outputs), 16 analog inputs, 4 UART's (hardware serial ports), a 16 MHz crystal oscillator, a USB 
@@ -78,4 +78,46 @@ To carve wax, the proper size and shape of block or tube is chosen, in the prefe
 1. Length	101.52 mm
 1. Width	53.3 mm
 1. Weight	37 g
+
+
+* IR sensor Module 
+
+Pin Configuration
+
+| Pin Name | Description |
+|----------|-------------|
+| VCC | Power Supply Input |
+| GND | Power Supply Ground | 
+| OUT | Active High Output |
+
+IR Sensor Module Features
+
+•5VDC Operating voltage
+
+•I/O pins are 5V and 3.3V compliant
+
+•Range: Up to 20cm
+
+•Adjustable Sensing range
+
+•Built-in Ambient Light Sensor
+
+•20mA supply current
+
+•Mounting hole
+
+Brief about IR Sensor Module 
+
+The IR sensor module consists mainly of the IR Transmitter and Receiver, Opamp, Variable Resistor (Trimmer pot), output LED in brief.
+IR LED Transmitter
+IR LED emits light, in the range of Infrared frequency. IR light is invisible to us as its wavelength (700nm – 1mm) is much higher than the visible light range. IR LEDs have light emitting angle of approx. 20-60 degree and range of approx. few centimeters to several feets, it depends upon the type of IR transmitter and the manufacturer. Some transmitters have the range in kilometers. IR LED white or transparent in colour, so it can give out amount of maximum light.
+Photodiode Receiver
+Photodiode acts as the IR receiver as its conducts when light falls on it. Photodiode is a semiconductor which has a P-N junction, operated in Reverse Bias, means it start conducting the current in reverse direction when Light falls on it, and the amount of current flow is proportional to the amount of Light. This property makes it useful for IR detection. Photodiode looks like a LED, with a black colour coating on its outer side, Black colour absorbs the highest amount of light.
+LM358 Opamp
+LM358 is an Operational Amplifier (Op-Amp) is used as voltage comparator in the IR sensor. the comparator will compare the threshold voltage set using the preset (pin2) and the photodiode’s series resistor  voltage (pin3).
+Photodiode’s series resistor voltage drop > Threshold voltage = Opamp output is High
+Photodiode’s series resistor voltage drop < Threshold voltage = Opamp output is Low
+When Opamp's output is high the LED at the Opamp output terminal turns ON (Indicating the detection of Object).
+
+
 
