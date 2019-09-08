@@ -29,3 +29,4 @@
 | 17 | Do you wan't the machine to turn off automatically as soon as the work is done ? | Yes | Function |
 | 18 | Would you like to reuse waste wax particles collected by the machine ? | Yes,we would like to reuse them | Objective | 
 | 19 | What is the age of person who is gonna handle the machine ? | Above 18 years | Constraint | 
+| 20 | Weather machine should be portable ? | Of course, it should be portable | Objective |
