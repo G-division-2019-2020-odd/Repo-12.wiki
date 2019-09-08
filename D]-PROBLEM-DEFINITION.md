@@ -10,9 +10,9 @@
 
 |Slno.| Questions | Answers | Objective | Constraints | Function |
 |-----|-----------|---------|-----------|-------------|----------|
-|1|What is Storing capacity of wax?|2 kg| |yes| |
-|2|what is size of the machine?|2 * 2 * 2 feet| |yes| |
-|3|what is cost of the machine?|less than 4000 Rs| |yes| |
+|1|Should machine be safe?|YES|YES|-------|--------|
+|2|what are the dimensions of the machine?|2ft X 2ft X 2ft|------- |YES|-------- |
+|3|what is budget of the machine?|less than 4000 Rs|------ |YES|------ |
 |4|what should the wax carving machine be able to carve?|Different shapes provided by the user|yes| | |
 |5|How many models should it prepare at one time?|1|yes| | |
 |6|What should be the kind of wax?|not much smooth nor hard|yes| | |
