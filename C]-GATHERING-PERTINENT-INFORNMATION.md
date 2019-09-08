@@ -85,6 +85,8 @@ To carve wax, the proper size and shape of block or tube is chosen, in the prefe
 
 * IR sensor Module 
 
+  ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/IR-Sensor-Module-Image.png)
+
 Pin Configuration
 
 | Pin Name | Description |
