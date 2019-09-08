@@ -18,33 +18,35 @@ To carve wax, the proper size and shape of block or tube is chosen, in the prefe
 [TOOLS](https://www.gesswein.com/c-105-wax-carving-tools.aspx)
 ## HEAT SOURCES
 
-## 1. Electric wax pen
+# 1. Electric wax pen
+![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/electric%20wax%20pen.jpg)
+
 ### 1. Electric knife you can work at temperatures 50 ℃ to 200 ℃ with button,
 ### 2. Electric carving wax knife is more efficient than other wax metal knife.
 ### 3. It’s significant advantage is the long use time
 ### 4. The LED visual control button makes the operating more conveniently
 ### 5. The working temperature can be kept even after power off.
 
-## 2. Battery operator wax pan
+# 2. Battery operator wax pan
 ### 1. BEAD THREAD & JEWELRY WAX DESIGN PEN PERFECT END THREAD BURNER DESIGN & REPAIR BATTERY OPERATED PEN for WAX WORK - BEADING THREAD REPAIR
 ### 2. The ultimate tool for bead stringers and wax design work. Thread Burner is perfect for stopping frayed ends of thread on embellishments, peyote stitch, or anywhere raw ends need to be eliminated. Cuts and cauterizes! Fact is that the tip heats to red hot at the touch of a button and melts synthetic threads so that they don’t unravel.
 ### 3. Tool is ideal for both wax working and bead working on threads, pen is the ultimate cordless wax tool. A fine tipped, battery operated wax pen for design and modeling on wax. Wax tool is Lightweight, Plastic Body is powered by one AA battery.
 ### 4. Instant heat up to 850°F with finger pressure control makes it ideal for design work, wax sprue work, or for everyday bench jobs. Form beads and details, whisk away flares or spray and repair floaters and accidents. The tip is specially designed to transfer wax to models. In Bead work it is perfect for stopping frayed ends of thread on embellishments, peyote stitch, or anywhere raw ends need to be eliminated. Cuts and cauterizes! Fact is that the tip heats to red hot at the touch of a button and melts synthetic threads so that they don’t unravel.
 
-## 3. Alcohol lamps(Denaturated alcohol)
+# 3. Alcohol lamps(Denaturated alcohol)
 ### 1. Alcohol Burner Lamp:150mL alcohol burner for use with science experiments requiring a low heat source.
 ### 2. 5 Replacement Wicks &One Funnel : Provide 5 free replacement 6inch Wicks and one funnel to add alcohol, easy to use.
 ### 3. Quality and Safety:Made of Lead-free glass, thick anti-slip design, wear-resistant, stable and safe.
 ### 4. Product Contains:1*150mL Alcohol Burner, 5* Wicks, 1* Funnel.
 
 
-## 4. Aluminium foil 
+# 4. Aluminium foil 
 ### Aluminium foil has a shiny side and a matte side. The shiny side is produced when the aluminium is rolled during the final pass. It is difficult to produce rollers with a gap fine enough to cope with the foil gauge, therefore, for the final pass, two sheets are rolled at the same time, doubling the thickness of the gauge at entry to the rollers. When the sheets are later separated, the inside surface is dull, and the outside surface is shiny. This difference in the finish has led to the perception that favouring a side has an effect when cooking. While many believe (wrongly) that the different properties keep heat out when wrapped with the shiny finish facing out, and keep heat in with the shiny finish facing inwards, the actual difference is imperceptible without instrumentation. Increased reflectivity decreases both absorption and emission of radiation. Foil may have a non-stick coating on only one side.[10] The reflectivity of bright aluminium foil is 88% while dull embossed foil is about 80
 
-## 5. Spiro blade(Important tool)
+# 5. Spiro blade(Important tool)
 ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/Spiro%20blade.png)
 
-## 6. Saw,Milter boxes And some different Shaping tools(Like Bracelet,Rings,etc.,)
+# 6. Saw,Milter boxes And some different Shaping tools(Like Bracelet,Rings,etc.,)
 
 ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/iron%20box.png)
 
@@ -53,21 +55,21 @@ To carve wax, the proper size and shape of block or tube is chosen, in the prefe
 ### Consists of extruded aluminum miter box, 6"L x 2"W, steel back saw and stop-lock.
 
 
-7. Prank shaft with variety of blades
+# 7. Prank shaft with variety of blades
 
 ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/guage%20tools.png)
 
-8. Variety of knifes(Double ended,single ended,etc.,)
-9. Divider and some hand made wax tools(For shaping purpose)
-10. Heavy gauge cutting needles
+# 8. Variety of knifes(Double ended,single ended,etc.,)
+# 9. Divider and some hand made wax tools(For shaping purpose)
+# 10. Heavy gauge cutting needles
 
 
 
-11. Some solutions for Polishing wax
-12. Some materials for making attachment between two wax
-13. Eye protection
+# 11. Some solutions for Polishing wax
+# 12. Some materials for making attachment between two wax
+# 13. Eye protection
 
-  Some Information About 'Arduino Starter Kit'
+# Some Information About 'Arduino Starter Kit'
 
 *  Arduino Mega 2560
     
