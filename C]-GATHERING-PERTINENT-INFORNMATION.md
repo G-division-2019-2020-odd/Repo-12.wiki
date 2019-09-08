@@ -15,9 +15,7 @@ To carve wax, the proper size and shape of block or tube is chosen, in the prefe
 ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/images%20(1).jpg)
 
 # Tools required for wax carving based on DIY projects
-![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/Screenshot%20(2).png)
-![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/download%20(1).jpg)
-
+[tools](https://www.gesswein.com/c-105-wax-carving-tools.aspx)
 ## HEAT SOURCES
 1. Electric wax pan
 2. Battery operator wax pan
