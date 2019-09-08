@@ -49,9 +49,33 @@ To carve wax, the proper size and shape of block or tube is chosen, in the prefe
 12. Some materials for making attachment between two wax
 13. Eye protection
 
- 
+  Some Information About 'Arduino Starter Kit'
+
+1. Arduino Mega 2560
+    
+  The Arduino Mega2560 is a microcontroller board based on the ATmega2560. It has 54 digital input/output pins (of which
+  15 can be used as PWM outputs), 16 analog inputs, 4 UART's (hardware serial ports), a 16 MHz crystal oscillator, a USB 
+  connection, a power jack, an ICSP header, and a reset button. It contains everything needed to support the 
+  micro controller; simply connect it to a computer with a USB cable or power it with a AC-to-DC adapter or battery to get 
+  started. The Mega 2560 board is compatible with most shields designed for the Uno and the former boards Duemilanove or 
+  Diecimila 
 
 
+  Micro controller AT mega 2560
 
-
+1. Operating Voltage 5V  
+1. Input Voltage (recommended) 7-12v
+1. Input Voltage (limit)	6-20V
+1. Digital I/O Pins	54 (of which 15 provide PWM output)
+1. Analog Input Pins	16
+1. DC Current per I/O Pin	20 mA
+1. DC Current for 3.3V Pin	50 mA
+1. Flash Memory	256 KB of which 8 KB used by bootloader
+1. SRAM	8 KB
+1. EEPROM	4 KB
+1. Clock Speed	16 MHz
+1. LED_BUILTIN	13
+1. Length	101.52 mm
+1. Width	53.3 mm
+1. Weight	37 g
 
