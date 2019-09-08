@@ -31,10 +31,11 @@
 | 19 | Would you like to reuse waste wax particles collected by the machine ? | Yes,we would like to reuse them | Objective | 
 | 20 | What is the age of person who is gonna handle the machine ? | Above 18 years | Constraint | 
 | 21 | Weather machine should be portable ? | Of course, it should be portable | Objective |
+| 22 | What kind of wax is used for carving ? | Normal wax | Objective |
 
-# Following was the information obtained through the basic reasearch and client interaction.
+# Following was the information obtained through the basic research and client interaction.
 | S.No | Observations from survey | Requirements |
 |------|--------------------------|--------------|
 | 1 | cost of the machine | 4000 |
 | 2 | Weight of the machine | 2-3 kg |
-| 3 | Area occupied by machine | 2 * 2 * 2 feet |
+| 3 | Area occupied by machine | 2 * 2 * 2(l*b*h) feet |
