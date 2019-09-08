@@ -39,3 +39,10 @@
 | 1 | cost of the machine | 4000 |
 | 2 | Weight of the machine | 2-3 kg |
 | 3 | Area occupied by machine | 2 * 2 * 2(l*b*h) feet |
+
+## 1.1 Prepare a list of design objectives
+| sl.no | Objectives |
+|-------|------------|
+| 1 | Cost of Machine |
+| 2 | User friendly |
+| 3 | Safety measures |
