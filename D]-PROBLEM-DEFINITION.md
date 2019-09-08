@@ -16,4 +16,8 @@
 | 4 | What should be the source of energy for the machine ? | Electricity | Objective |
 | 5 | Do you need any battery backup for machine ? | Yes,we do need that | Objective | 
 | 6 | Do you want a storage space for the wax within the machine ? | Yes | Objective | 
-| 7 | Do you want the machine to collect waste particles automatically ? | yes | Objective |     
+| 7 | Do you want the machine to collect waste particles automatically ? | yes | Objective | 
+| 8 | Should the machine be user friendly ? | Yes | Objective |  
+| 9 | Would you like to control the machine even through your mobile applications ? | Yes, that would be a cool feature | Function
+| 10 | Do you need any notification/indication for the errors during carving process | Yes | Function |
+| 11 | Do you wan't the machine to turn off automatically as soon as the work is done ? | Yes | Function |   
