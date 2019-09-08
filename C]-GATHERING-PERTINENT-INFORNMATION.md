@@ -211,6 +211,11 @@ The value of the resistance can be changed from zero to a defined upper limit, b
 Since it coverts rotary or linear motion by the operator into a change in resistance(hence a change in electric parameter), it can be called an electro-mechanical transducer. They are passive in nature, therefore dissipate power rather than supplying power to the circuit.
 
 
+* Breadboard 440 pts
+
+A breadboard is a solderless device for temporary prototype with electronics and test circuit designs. Most electronic components in electronic circuits can be interconnected by inserting their leads or terminals into the holes and then making connections through wires where appropriate. The breadboard has strips of metal underneath the board and connect the holes on the top of the board. The metal strips are laid out as shown below. Note that the top and bottom rows of holes are connected horizontally and split in the middle while the remaining holes are connected vertically.
+
+
 
 
 
