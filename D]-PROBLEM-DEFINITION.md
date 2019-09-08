@@ -23,14 +23,16 @@
 | 11 | What would be usual size of model you want machine to prepare ? | Nearly 10 * 4 * 3(l*b*h)cm| Constraint | 
 | 12 | Do you want the machine to collect waste particles automatically ? | yes | Objective |    
 | 13 | Should the machine be user friendly ? | Yes | Objective |
-| 14 | Would you like to control the machine even through your mobile applications ? | Yes, that would be a cool feature | Function
+| 14 | Would you like to control the machine even through your mobile applications ? | Yes, that would be a cool feature | Function |
 | 15 | How many models should machine prepare at a time ? | 1 | Objective |
 | 16 | Do you need any notification/indication for the errors during carving process ? | Yes | Function |
 | 17 | Do you wan't the machine to turn off automatically as soon as the work is done ? | Yes | Function |
-| 18 | Would you like to reuse waste wax particles collected by the machine ? | Yes,we would like to reuse them | Objective | 
+| 18 | Would you like to reuse waste wax particles collected by the machine ? | Yes,we would like to reuse them | Function|  
 | 19 | What is the age of person who is gonna handle the machine ? | Above 18 years | Constraint | 
 | 20 | Weather machine should be portable ? | Of course, it should be portable | Objective |
-| 21 | What kind of wax is used for carving ? | Normal wax | Objective |
+| 21 | What kind of wax is used for carving ? | Bees wax | Objective |
+| 22 | Time required to carve 1 model/shape | as less as possible | Objective |
+| 23 | Weather you want to use single colour wax or multi colured wax | single coloured wax | Objective |
 
 # Following was the information obtained through the basic research and client interaction.
 | S.No | Observations from survey | Requirements |
@@ -38,10 +40,32 @@
 | 1 | cost of the machine | 4000 |
 | 2 | Weight of the machine | 2-3 kg |
 | 3 | Area occupied by machine | 2 * 2 * 2(l*b*h) feet |
-
+| 4 | Time management by machine | as less as possible |
+| 5 | 
 ## 1.1 Prepare a list of design objectives
 | sl.no | Objectives |
 |-------|------------|
 | 1 | Cost of Machine |
 | 2 | User friendly |
 | 3 | Safety measures |
+| 4 | Dimensions of machine |
+| 5 | Economy of Machine |
+| 6 | Durability |
+| 7 | Portable of machine |
+| 8 | Time management by machine to carve 1 model/shape | 
+| 9 | Single coloured wax should be used |
+| 10 | Aesthetic looking  of machine |
+
+# Version 1.1.
+## Design a wax carving machine for the client which must be Secured,economy,user friendly,portable,durability and Aesthetic looking
+
+## PAIR VISE COMPARISON CHART (PCC)
+
+| Goals | Secured | Economy | User-friendly | Portable | Long lasting | Aesthetic looking| Score |
+|-------|---------|---------|---------------|----------|--------------|------------------|-------|
+| Secured | ***** |    1    |       1       |    1     |       1      |         1        |   5   |
+| Economy |   0   |  *****  |       1       |    1     |       1      |         1        |   4   |
+| User-friendly | 0 |   0   |     *****     |    1     |       1      |         1        |   3   |
+| Portable |   0  |    0    |       0       |   *****  |       1      |         1        |   2   |
+| Long lasting | 0 |   0    |       0       |    0     |     *****    |         1        |   1   |
+| Aesthetic looking | 0 | 0 |       0       |    0     |       0      |       *****      |    0  |
