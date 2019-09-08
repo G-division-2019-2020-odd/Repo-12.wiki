@@ -293,7 +293,7 @@ A voltage regulator IC maintains the output voltage at a constant value. 7805 IC
 
 * Resistor Box
 
-   
+   ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/rb.jpg)
 
 The box which contains the resistors of different values for estimating and comparing the resistance is known as the resistance box. The accuracy of the resistance box is very high. The main application of the resistance box is to control the specific value of current to flow through the circuit.
 
