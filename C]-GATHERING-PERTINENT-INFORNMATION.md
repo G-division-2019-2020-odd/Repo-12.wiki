@@ -262,6 +262,25 @@ Rated voltage ： 5VDC Number of Phase 4 Speed Variation Ratio 1/64 Stride Angle
 * Stepper motor driver module ULN2003
 
 
+The ULN2003 is one of the most common motor driver ICs that houses an array of 7 Darlington transistor pairs, each capable of driving loads up to 500mA and 50V. Basically, a Darlington pair is a pair of transistors, where the second transistor amplifies the output current of the first transistor. The ULN2003 IC is needed to drive the motor with an Arduino, but they come in convenient and cheap driver boards that are readily available complete with indicator LEDs. So it’s better to grab one of these rather than breadboarding the IC itself.
+
+The 28BYJ-48 stepper motor consumes high current and hence, we will need to use a driver IC like the ULN2003 in order to control the motor with a microcontroller like the Arduino. Known for its high current and high voltage capacity, the ULN2003 gives a higher current gain than a single transistor and enables the low voltage and low current output of a microcontroller to drive a higher current stepper motor. For example, a stepper motor that needs 9V and 300mA to operate cannot be powered by an Arduino. Hence, we connect this IC to source for enough current and voltage for the motor. If you have to power anything more than 5V and 80mA, the ULN2003 driver board should be used.
+
+* Jumper wire
+
+Jumper wires are simply wires that have connector pins at each end, allowing them to be used to connect two points to each other without soldering. Jumper wires are typically used with breadboards and other prototyping tools in order to make it easy to change a circuit as needed
+
+
+* 7805 IC
+
+A voltage regulator IC maintains the output voltage at a constant value. 7805 IC, a member of 78xx series of fixed linear voltage regulators used to maintain such fluctuations, is a popular voltage regulator integrated circuit (IC). The xx in 78xx indicates the output voltage it provides.
+
+
+* Resistor Box
+
+The box which contains the resistors of different values for estimating and comparing the resistance is known as the resistance box. The accuracy of the resistance box is very high. The main application of the resistance box is to control the specific value of current to flow through the circuit.
+
+
 
 
 
