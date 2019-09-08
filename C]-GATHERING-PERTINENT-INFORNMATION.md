@@ -59,6 +59,7 @@ To carve wax, the proper size and shape of block or tube is chosen, in the prefe
   micro controller; simply connect it to a computer with a USB cable or power it with a AC-to-DC adapter or battery to get 
   started. The Mega 2560 board is compatible with most shields designed for the Uno and the former boards Duemilanove or 
   Diecimila 
+
   ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/Arduino%20board.jpg)
 
   Micro controller AT mega 2560
