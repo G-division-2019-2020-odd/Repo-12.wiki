@@ -201,6 +201,15 @@ Supported Microcontrollers = Standard interface that can be controlled directly 
                              PIC, DSP, ARM, ARM, MSP430, TTL logic)
 
 
+* Potentiometer 10k
+
+The potentiometers or the “pots”, as it is commonly known in the electric circles, is a three terminal variable resistor. Out of its three terminals, two of them are fixed and one  is a varying (linear / rotary) terminal.
+The value of the resistance can be changed from zero to a defined upper limit, by just manually sliding the contact over a resistive strip.  As the resistance changes, the current through the circuit changes and hence according to the ohms law, the voltage across the resistive material also changes.
+
+Since it coverts rotary or linear motion by the operator into a change in resistance(hence a change in electric parameter), it can be called an electro-mechanical transducer. They are passive in nature, therefore dissipate power rather than supplying power to the circuit.
+
+
+
 
 
 
