@@ -260,6 +260,7 @@ Applications
 
 * Stepper motor 28BYJ48 5 Volts
 
+   ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/stepper.jpg)
 
 The 28BYJ-48 stepper motor is a commonly used stepper motor, which converts electrical pulses into discrete mechanical rotation. Why is the name stepper used, you may ask. That is because when electrical signals are applied, the stepper motor rotates in accurate and fixed angle increments known as steps. The motor consists of 4 coils that make a ring around the rotor. These coils are known as the stator, as they are stationary and static. Each coil is rated at +5V, making it easy to control with any microcontroller, such as an Arduino.
 
