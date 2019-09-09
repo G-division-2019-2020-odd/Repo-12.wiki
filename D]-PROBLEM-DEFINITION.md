@@ -18,21 +18,19 @@
 | 6 | What should be the source of energy for the machine ? | Electricity | Objective |
 | 7 | Do you need any battery backup for machine ? | Yes,we do need that | Objective |
 | 8 | Whether the battery should be present external or internal ? | internal | Objective |
-| 9 | Do you want the machine to be movable or it would be fixed in a particular place | No we want the machine to be movable | Objective |  
-| 10 | Whether machine should move automatic or manually ? | It can be moved by Manually | Objective | 
-| 11 | What would be usual size of model you want machine to prepare ? | Nearly 10 * 4 * 3(l*b*h)cm| Constraint | 
-| 12 | Do you want the machine to collect waste particles automatically ? | yes | Objective |    
-| 13 | Should the machine be user friendly ? | Yes | Objective |
-| 14 | Would you like to control the machine even through your mobile applications ? | Yes, that would be a cool feature | Function |
-| 15 | How many models should machine prepare at a time ? | 1 | Objective |
-| 16 | Do you need any notification/indication for the errors during carving process ? | Yes | Function |
-| 17 | Do you wan't the machine to turn off automatically as soon as the work is done ? | Yes | Function |
-| 18 | Would you like to reuse waste wax particles collected by the machine ? | Yes,we would like to reuse them | Function|  
-| 19 | What is the age of person who is gonna handle the machine ? | Above 18 years | Constraint | 
-| 20 | Weather machine should be portable ? | Of course, it should be portable | Objective |
-| 21 | What kind of wax is used for carving ? | Bees wax | Objective |
-| 22 | Time required to carve 1 model/shape | as less as possible | Objective |
-| 23 | Weather you want to use single colour wax or multi colured wax | single coloured wax | Objective |
+| 9 | What would be usual size of model you want machine to prepare ? | Nearly 10 * 4 * 3(l*b*h)cm| Constraint | 
+| 10 | Do you want the machine to collect waste particles automatically ? | yes | Objective |    
+| 11 | Should the machine be user friendly ? | Yes | Objective |
+| 12 | Would you like to control the machine even through your mobile applications ? | Yes, that would be a cool feature | Function |
+| 13 | How many models should machine prepare at a time ? | 1 | Objective |
+| 14 | Do you need any notification/indication for the errors during carving process ? | Yes | Function |
+| 15 | Do you wan't the machine to turn off automatically as soon as the work is done ? | Yes | Function |
+| 16 | Would you like to reuse waste wax particles collected by the machine ? | Yes,we would like to reuse them | Function|  
+| 17 | What is the age of person who is gonna handle the machine ? | Above 18 years | Constraint | 
+| 18 | Weather machine should be portable ? | Of course, it should be portable | Objective |
+| 19 | What kind of wax is used for carving ? | Bees wax | Objective |
+| 20 | Time required to carve 1 model/shape | as less as possible | Objective |
+| 21 | Weather you want to use single colour wax or multi colured wax | single coloured wax | Objective |
 
 # Following was the information obtained through the basic research and client interaction.
 | S.No | Observations from survey | Requirements |
