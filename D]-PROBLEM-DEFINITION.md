@@ -59,14 +59,13 @@
 
 ## PAIR VISE COMPARISON CHART (PCC)
 
-| Goals | Secured | Economy | User-friendly | Portable | Long lasting | Aesthetic looking| Score |
-|-------|---------|---------|---------------|----------|--------------|------------------|-------|
-| Secured | ***** |    1    |       1       |    1     |       1      |         1        |   5   |
-| Economy |   0   |  *****  |       1       |    1     |       1      |         1        |   4   |
-| User-friendly | 0 |   0   |     *****     |    1     |       1      |         1        |   3   |
-| Portable |   0  |    0    |       0       |   *****  |       1      |         1        |   2   |
-| Long lasting | 0 |   0    |       0       |    0     |     *****    |         1        |   1   |
-| Aesthetic looking | 0 | 0 |       0       |    0     |       0      |       *****      |    0  |
+| Goals | Secured | Economy | User-friendly | Portable | Aesthetic looking| Score |
+|-------|---------|---------|---------------|----------|------------------|-------|
+| Secured | ***** |    1    |       1       |    1     |         1        |   5   |
+| Economy |   0   |  *****  |       1       |    1     |         1        |   4   |
+| User-friendly | 0 |   0   |     *****     |    1     |         1        |   3   |
+| Portable |   0  |    0    |       0       |   *****  |         1        |   2   |
+| Aesthetic looking | 0 | 0 |       0       |    0     |       *****      |    0  |
 
 # 1.2. Identify the constraints
 | slno. | Constraints |
