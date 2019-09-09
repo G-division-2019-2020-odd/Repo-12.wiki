@@ -17,9 +17,9 @@
 | 5 | What would be your budget for the construction of machine ? | Rs 4000 | Constraint |
 | 6 | What should be the source of energy for the machine ? | Electricity | Objective |
 | 7 | Do you need any battery backup for machine ? | Yes,we do need that | Objective |
-| 8 | Weather the battery should be present external or internal ? | internal | Objective |
+| 8 | Whether the battery should be present external or internal ? | internal | Objective |
 | 9 | Do you want the machine to be movable or it would be fixed in a particular place | No we want the machine to be movable | Objective |  
-| 10 | Weather machine should move automatic or manually ? | It can be moved by Manually | Objective | 
+| 10 | Whether machine should move automatic or manually ? | It can be moved by Manually | Objective | 
 | 11 | What would be usual size of model you want machine to prepare ? | Nearly 10 * 4 * 3(l*b*h)cm| Constraint | 
 | 12 | Do you want the machine to collect waste particles automatically ? | yes | Objective |    
 | 13 | Should the machine be user friendly ? | Yes | Objective |
