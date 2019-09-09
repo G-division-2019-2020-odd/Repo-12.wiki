@@ -13,7 +13,7 @@
 | 1 | What should be the weight of machine ? | 2-3 kg | Constraint |
 | 2 | Should the machine be safe to use ? |Of course it should be safe to use | Objective|
 | 3 | What should the wax carving machine be able to carve ? | Different shapes/designs provided by the user | Objective |
-| 4 | What should be the area/size of the machine ? | 2 * 2 * 2 (l*b*h) Feet | Constraint |
+| 4 | What should be the area/size of the machine ? | 2 * 2 * 2 (l * b * h) Feet | Constraint |
 | 5 | What would be your budget for the construction of machine ? | Rs 4000 | Constraint |
 | 6 | What should be the source of energy for the machine ? | Electricity | Objective |
 | 7 | Do you need any battery backup for machine ? | Yes,we do need that | Objective |
