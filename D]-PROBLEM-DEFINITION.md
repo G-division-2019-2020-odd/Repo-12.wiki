@@ -13,12 +13,12 @@
 | 1 | What should be the weight of machine ? | 2-3 kg | Constraint |
 | 2 | Should the machine be safe to use ? |Of course it should be safe to use | Objective|
 | 3 | What should the wax carving machine be able to carve ? | Different shapes/designs provided by the user | Objective |
-| 4 | What should be the area/size of the machine ? | 2 * 2 * 2(l*b*h) Feet | Constraint |
+| 4 | What should be the area/size of the machine ? | 2 * 2 * 2 (l*b*h) Feet | Constraint |
 | 5 | What would be your budget for the construction of machine ? | Rs 4000 | Constraint |
 | 6 | What should be the source of energy for the machine ? | Electricity | Objective |
 | 7 | Do you need any battery backup for machine ? | Yes,we do need that | Objective |
 | 8 | Whether the battery should be present external or internal ? | internal | Objective |
-| 9 | What would be usual size of model you want machine to prepare ? | Nearly 10 * 4 * 3(l*b*h)cm| Constraint | 
+| 9 | What would be size of the model you want machine to prepare ? | Nearly 10 * 4 * 3 (l*b*h) cm| Constraint | 
 | 10 | Do you want the machine to collect waste particles automatically ? | yes | Objective |    
 | 11 | Should the machine be user friendly ? | Yes | Objective |
 | 12 | Would you like to control the machine even through your mobile applications ? | Yes, that would be a cool feature | Function |
@@ -27,10 +27,10 @@
 | 15 | Do you wan't the machine to turn off automatically as soon as the work is done ? | Yes | Function |
 | 16 | Would you like to reuse waste wax particles collected by the machine ? | Yes,we would like to reuse them | Function|  
 | 17 | What is the age of person who is gonna handle the machine ? | Above 18 years | Constraint | 
-| 18 | Weather machine should be portable ? | Of course, it should be portable | Objective |
+| 18 | Whether machine should be portable ? | Of course, it should be portable | Objective |
 | 19 | What kind of wax is used for carving ? | Bees wax | Objective |
 | 20 | Time required to carve 1 model/shape | as less as possible | Objective |
-| 21 | Weather you want to use single colour wax or multi colured wax | single coloured wax | Objective |
+| 21 | Whether you want to use single colour wax or multi colured wax | single coloured wax | Objective |
 
 # Following was the information obtained through the basic research and client interaction.
 | S.No | Observations from survey | Requirements |
