@@ -11,6 +11,7 @@ Design a wax carving machine that should be safe, potable, user friendly . The w
 ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/BLACK%20BOX.jpg)
 
 # USER CASE DIAGRAM
+![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/USER%20CASE%20STUDY.jpg)
 
 
 
