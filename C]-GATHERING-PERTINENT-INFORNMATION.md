@@ -48,6 +48,7 @@ To carve wax, the proper size and shape of block or tube is chosen, in the prefe
 
 # 5. Spiro blade(Important tool)
 ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/Spiro%20blade.png)
+### Spiro comes with two styles of spiralizing blade- coarse and fine- for different noodle thicknesses plus a handy grating blade for cheese and salads. It features a soft-grip lid for easy turning, and two guide arms that help keep food straight as you twist.
 
 # 6. Saw,Milter boxes And some different Shaping tools(Like Bracelet,Rings,etc.,)
 
@@ -61,16 +62,6 @@ To carve wax, the proper size and shape of block or tube is chosen, in the prefe
 # 7. Prank shaft with variety of blades
 
 ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/guage%20tools.png)
-
-# 8. Variety of knifes(Double ended,single ended,etc.,)
-# 9. Divider and some hand made wax tools(For shaping purpose)
-# 10. Heavy gauge cutting needles
-
-
-
-# 11. Some solutions for Polishing wax
-# 12. Some materials for making attachment between two wax
-# 13. Eye protection
 
 # Some Information About 'Arduino Starter Kit'
 
