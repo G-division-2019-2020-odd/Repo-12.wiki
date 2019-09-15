@@ -40,6 +40,9 @@ Design a wax carving machine that should be safe, potable, user friendly . The w
 |   4   |  | Finishes the wax carving on the basis of user input design |
 |   5   | Verifying the design and taking out the carved wax | | 
 
+# FUNCTION TREE
+
+
 # GLASS BOX 
 ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/GLASS%20BOX.jpg)
 
