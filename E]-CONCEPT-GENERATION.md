@@ -31,3 +31,12 @@ Design a wax carving machine that should be safe, potable, user friendly . The w
 |   4   |   | Machine stops and turn off |
 
 
+## 3.PROVIDING DESIGNING INFORMATION
+| Sl.no | User action | Machine action |
+|-------|-------------|----------------|
+|   1   | Uploading the design to the machine by pc or mobile |    |
+|   2   |   | Reads the design give by the user |
+|   3   |  | Analysis the data design and starts carving the wax |
+|   4   |  | Finishes the wax carving on the basis of user input design |
+|   5   | Verifying the design and taking out the carved wax | | 
+
