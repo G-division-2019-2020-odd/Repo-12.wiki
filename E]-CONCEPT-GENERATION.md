@@ -59,5 +59,6 @@ Design a wax carving machine that should be safe, potable, user friendly . The w
 | Craving tools | | | | |
 | Energy source | ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/electricty.jpg) | ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/battery%20box.jpg) | | |
 | Controlling of machine | ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/lapptop.jpg) | ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/phone.jpg) | ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/pc.jpg) | ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/remote.jpg) |
+| Indication process | | | | |
 
 
