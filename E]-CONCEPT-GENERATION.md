@@ -13,6 +13,14 @@ Design a wax carving machine that should be safe, potable, user friendly . The w
 # USER CASE DIAGRAM
 ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/USER%20CASE%20STUDY.jpg)
 
+# IDENTIFIED CASE DIAGRAM:
+1.LOADING OF WAX SLABS
+
+| Sl.no | User action | Machine action |
+|-------|-------------|----------------|
+|  1   | placing the wax slabs on the plate |  |
+|  2   |  | it scans the present of wax slab on the plate |
+|  3  | Fixing the wax slabs correct to the plate |  |
 
 
 
