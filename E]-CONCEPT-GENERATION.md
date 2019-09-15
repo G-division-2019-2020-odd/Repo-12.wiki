@@ -41,5 +41,6 @@ Design a wax carving machine that should be safe, potable, user friendly . The w
 |   5   | Verifying the design and taking out the carved wax | | 
 
 # GLASS BOX 
+![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/GLASS%20BOX.jpg)
 
 
