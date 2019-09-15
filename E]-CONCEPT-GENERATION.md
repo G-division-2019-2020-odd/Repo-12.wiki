@@ -40,3 +40,6 @@ Design a wax carving machine that should be safe, potable, user friendly . The w
 |   4   |  | Finishes the wax carving on the basis of user input design |
 |   5   | Verifying the design and taking out the carved wax | | 
 
+# GLASS BOX 
+
+
