@@ -57,6 +57,6 @@ Design a wax carving machine that should be safe, potable, user friendly . The w
 | Functions | Mean-1 | Mean-2 | Mean-3 | Mean-4 |
 |-----------|--------|--------|--------|--------|
 | Craving tools | | | | |
-| Energy source | ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/electricty.jpg) |
+| Energy source | ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/electricty.jpg) | ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/battery%20box.jpg) |
 
 
