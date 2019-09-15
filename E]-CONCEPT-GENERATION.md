@@ -1,2 +1,4 @@
 # PROBLEM DEFINITION
 Design a wax carving machine that should be safe, potable, user friendly . The wax carving machine should be able to carve the design given by the user.The machine should be able to indicate the process completion. The machine should be able to store the remaining wax. The cost of the machine should not exceed Rs.4000 and the size of the machine should be 2 * 2 * 2(lbh) whereas weight of the machine should not be more than 2-3 kg.It should carve the design of 10 * 4 * 3(lbh)in cm.
+
+# BLACK BOX REPRESENTATION
