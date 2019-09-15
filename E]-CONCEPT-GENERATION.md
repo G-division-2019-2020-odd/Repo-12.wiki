@@ -3,3 +3,9 @@ Design a wax carving machine that should be safe, potable, user friendly . The w
 
 # BLACK BOX REPRESENTATION
 ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/BLACK%20BOX.jpg)
+
+|----| INPUT | OUTPUT |
+|----|-------|--------|
+| ENERGY | ELECTRICITY | SOUND,HEAT,MECHANICAL |
+| MATERIAL | SOAP WAX | CARVED WAX , WASTE PARTICLES |
+| DATA | DESIGN | NOTIFICATION |
