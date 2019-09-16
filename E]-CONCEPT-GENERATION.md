@@ -58,6 +58,6 @@ Design a wax carving machine that should be safe, potable, user friendly . The w
 | Carving tools | ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/dc%20motor.jpg) | | ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/carvers.jpeg) | |
 | Energy source | ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/electricty.jpg) | ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/battery%20box.jpg) | | |
 | Controlling of machine | ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/lapptop.jpg) | ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/phone.jpg) | ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/pc.jpg) | ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/remote.jpg) |
-| Indication process | ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/sound.png) | ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/led.jpg) | | |
+| Indication process | ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/sound.png) | ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/led.jpg) |![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/1_XQD57m7Snxj7gKAB_Q4QNw.jpeg) | |
 
 
