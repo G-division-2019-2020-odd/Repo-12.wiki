@@ -26,8 +26,8 @@ Design a wax carving machine that should be safe, potable, user friendly . The w
 | Sl.no | User action | Machine action |
 |-------|-------------|----------------|
 |   1   | Turn on the machine |   |
-|   2   |   | Machine starts and  Turns on |
-|   3   | Turn of the machine | |
+|   2   |   | Machine Gets started |
+|   3   | Turn off the machine | |
 |   4   |   | Machine stops and turn off |
 
 
