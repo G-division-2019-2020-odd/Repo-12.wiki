@@ -48,10 +48,9 @@ Design a wax carving machine that should be safe, potable, user friendly . The w
 
 # MAIN FUNCTIONS OF THE MACHINE
 1. Carving the wax
-2. Energy source 
-3. Controlling the machine
-4. Indication of process 
-5. Cleaning of remaining wax
+2. Machine control
+3. Indication of process 
+4. Cleaning of remaining wax
 
 # MORPHOLOGICAL CHART
 | Functions | Mean-1 | Mean-2 | Mean-3 | Mean-4 |
