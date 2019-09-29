@@ -20,4 +20,10 @@
 | Economy | | | | |
 | User friendly | | | | |
 | Portable | | | | |
-| 
+| Looking | | | | |
+| Cost | | | | |
+| +score | | | | |
+| -Score | | | | |
+| Total | | | | |
+
+The best concept selected is:-
