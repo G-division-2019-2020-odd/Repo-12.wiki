@@ -15,19 +15,20 @@
 # PUGH CHART
 | Objectives | Design Idea 1 | Design Idea 2 | Design Idea 3 | Design Idea 4 |
 |------------|---------------|---------------|---------------|---------------|
-| Safety | ++ | | | |
-| Economy | -- | | | |
-| User friendly | -- | | | |
-| Portable | - | | | |
-| +score | 20 | | | |
-| -Score | 41 | | | |
-| Total | -21 | | | |
+| Safety     |       ++      |      +        |    Datum      |       +       |
+| Economy    |       --      |      --       |    Datum      |      --       |
+| User friendly |    --      |      --       |    Datum      |       -       |
+| Portable | - | + | Datum | + |
+| +score | 20 | 10 | 0 | 17 |
+| -Score | 41 | 34 | 0 | 26 |
+| Total | -21 | -24 | 0 | -9 |
 
-The best concept selected is:-
+The best concept selected is:-Design Idea 3
 
 # justifications
 | Design Idea no. | Objective | Score given | Justification |
-|  | Safety | |  |
-| Economy | |  |
-| User friendly | | |
-| Portable | | | |
+|-----------------|-----------|-------------|---------------|
+|   | Safety | |  | |
+| | Economy | |  | |
+| | User friendly | | | |
+| | Portable | | | |
