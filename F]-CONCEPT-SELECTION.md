@@ -52,7 +52,7 @@ The best concept selected is:-Design Idea 3
 | 4 | User friendly | - | As it contain auto working machines it is a little complicated to control those machines | 
 | | Portable | + | Compare to datum it is not portable but compare to design 1 it is portable  | 
 
-## THE SELECTED DESIGN IDEA:- DESIGN IDEA 3
+## THE SELECTED DESIGN IDEA:- DESIGN 3
 
 
 
