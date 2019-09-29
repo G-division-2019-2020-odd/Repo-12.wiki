@@ -28,7 +28,22 @@ The best concept selected is:-Design Idea 3
 # justifications
 | Design Idea no. | Objective | Score given | Justification |
 |-----------------|-----------|-------------|---------------|
-| 1 | Safety | ++ | Because as it machine contains some auto working system there is no chance of getting hurt or damage  | 
+| | Safety | + | Because as it machine contains some auto working system there is no chance of getting hurt or damage  | 
 | | Economy | -- | The cost required to build auto working system is so high due to some expensive materials like sensors.| 
-| | User friendly | -- | As it contain auto working machines it is a little complicated to control those machines | 
+| 1 | User friendly | -- | As it contain auto working machines it is a little complicated to control those machines | 
 | | Portable | - | As the materials used to build some auto working materials are little weight compare to others | 
+
+| | Safety | + | Because as it machine contains some auto working system there is no chance of getting hurt or damage  | 
+| | Economy | -- | The cost required to build auto working system is so high due to some expensive materials.| 
+| 2 | User friendly | -- | As it contain auto working machines it is a little complicated to control those machines | 
+| | Portable | + | Compare to datum it is not portable but compare to design 1 it is portable | 
+
+| | Safety | + | Because as it machine contains some auto working system there is no chance of getting hurt or damage  | 
+| | Economy | -- | The cost required to build auto working system is so high due to some expensive materials | 
+| 4 | User friendly | - | As it contain auto working machines it is a little complicated to control those machines | 
+| | Portable | + | Compare to datum it is not portable but compare to design 1 it is portable  | 
+
+
+
+
+
