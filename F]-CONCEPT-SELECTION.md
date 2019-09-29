@@ -18,17 +18,17 @@
 | Safety     |       ++      |      +        |    Datum      |       +       |
 | Economy    |       --      |      --       |    Datum      |      --       |
 | User friendly |    --      |      --       |    Datum      |       -       |
-| Portable | - | + | Datum | + |
-| +score | 20 | 10 | 0 | 17 |
-| -Score | 41 | 34 | 0 | 26 |
-| Total | -21 | -24 | 0 | -9 |
+| Portable   |        -      |       +       |    Datum      |       +       |
+| +score     |       20      |      10       |      0        |       17      |
+| -Score     |       41      |      34       |      0        |       26      |
+| Total      |      -21      |     -24       |      0        |       -9      |
 
 The best concept selected is:-Design Idea 3
 
 # justifications
 | Design Idea no. | Objective | Score given | Justification |
 |-----------------|-----------|-------------|---------------|
-|   | Safety | |  | |
-| | Economy | |  | |
-| | User friendly | | | |
-| | Portable | | | |
+| 1 | Safety | ++ | Because as it machine contains some auto working system there is no chance of getting hurt or damage  | 
+| | Economy | -- | The cost required to build auto working system is so high due to some expensive materials like sensors.| 
+| | User friendly | -- | As it contain auto working machines it is a little complicated to control those machines | 
+| | Portable | - | As the materials used to build some auto working materials are little weight compare to others | 
