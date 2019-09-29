@@ -20,10 +20,16 @@
 | Economy | | | | |
 | User friendly | | | | |
 | Portable | | | | |
-| Looking | | | | |
 | Cost | | | | |
 | +score | | | | |
 | -Score | | | | |
 | Total | | | | |
 
 The best concept selected is:-
+
+# justifications
+| Design Idea no. | Objective | Score given | Justification |
+|  | Safety | |  |
+| Economy | |  |
+| User friendly | | |
+| Portable | | | |
