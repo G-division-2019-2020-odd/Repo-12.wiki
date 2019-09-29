@@ -8,6 +8,7 @@
 ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/DESIGN3.jpeg)
 
 # DESIGN 4
+![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/DESIGN%204.jpeg)
 
 # Assign Weightage for the stated Objectives
 | Objectives | Weightage |
