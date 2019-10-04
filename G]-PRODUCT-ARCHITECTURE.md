@@ -7,14 +7,13 @@
 # INTERACTION OF SUBSYSTEM:
 
 ## SUBSYSTEM INVOLVED:
-* Power unit
-* Design Upload unit
-* Carving Operation unit
+* Control unit
+* Carving unit
 * Movement unit
 
 | SUB UNITS | FLOW | DESIGN UPLOAD | CARVING OPERATION | MOVEMENT | JUSTIFICATION |
 | --------- | ---- | ------------ | --------------- | -------- | ------------- |
-|Power| Energy | Yes | Yes | Yes | Power is required to upload the design, carve and for movement |
+|Control | Energy | Yes | Yes | Yes | Power is required to upload the design, carve and for movement |
 |     | Material | No | No | No | There is no material flow from power unit to any other unit |
 |     | Data | Yes | No | No | Power is required for data of design to be uploaded into the machine |
 
@@ -26,7 +25,7 @@
 
 | SUB UNITS  | FLOW | DESIGN UPLOAD | CARVING OPERATION | MOVEMENT | JUSTIFICATION |
 | --------- | ---- | ------------ | --------------- | -------- | ------------- |
-| carving operation |  Energy | Yes | Yes | Yes | All the sub systems need current energy to flow |
+| carving  |  Energy | Yes | Yes | Yes | All the sub systems need current energy to flow |
 |     | Material | No | No | Yes | Carving operation is executed on the material by moving in 3 axis direction |
 |     | Data | no| Yes | Yes | Movement and design upload unit need to be in sync for the carving operations to begin |
 
