@@ -14,6 +14,8 @@
 | 7 | SERVO MOTOR | ------ | MG989G | 1 | ----- |
 | 8 | CONNECTOR FOR SERVO AND MOTOR PLACER | FOAM BOARD | THICKNESS=12mm ; LENGTH=6CM | 1 | CUTTING |
 | 9 | SCREWS | ----- | --------- | 2 | ------- |
+| 10 | GEARED MOTOR | ------- | 30 RPM | 1 | ------ |
+| 11 | WAX HOLDERS | PVC HALLOW PIPE | INNER DIA OF 25mm ; LENGTH=7CM | 2 | ----- |
 
 ## 3D MODELL
 ### CARVING UNIT WITHOUT BOX
