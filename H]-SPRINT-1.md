@@ -21,3 +21,5 @@
 
 ## 3D MODELL
 ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/SPRINT%201.png)
+
+## FLOWCHART:
