@@ -5,6 +5,13 @@
 ## BILL OF MATERIALS:
 | SL.NO | PART NAME | MATERIAL WITH WHICH THE PART IS MADE | DESCRIPTION ABOUT PART | QUANTITY REQUIRED | FABRICATION PROCESS |
 |-------|-----------|--------------------------------------|------------------------|-------------------|---------------------------|
+| 1 | MOTOR PLACER | FOAM BOARD | THICKNESS=12mm ; LENGTH=15CM ; BREADTH=4.5CM | 1 | CUTTING |
+| 2 | SUPPORTING TRACKS FOR MOTOR PLACER | ALUMINIUM ROD | DIA = 6mm ; LENGTH=18CM | 2 | CUTTING |
+| 3 | MOTOR CLAMP | --- | ------ | 1 |------|
+| 4 | DC GEARED MOTOR | ---- | 300 RPM | 1 | ----- |
+| 5 | CARVING TOOL | ---- | 4mm | 1 | ----- |
+| 6 | CARVING TOOL HOLDER | NYLON ROD | DIAMETER=20mm ; ONE DIA=4mm ; SHAFT DIA=6mm | 1 | LATHE MACHINE |
+
 ## 3D MODELL
 ### CARVING UNIT WITHOUT BOX
 ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/sprint%202.png)
