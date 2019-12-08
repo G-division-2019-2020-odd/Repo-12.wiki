@@ -16,6 +16,8 @@
 | 8 | BEARINGS | - | INTERNAL DIA=6mm ; EXTERNAL DIA = 13mm | 1 | -- |
 | 9 | SUPPORTING TRACKS | ALUMINIUM ROD | DIAMETER=6mm ; LENGTH=28CM | 2 | CUTTING |
 | 10 | CONNECTOR BETWEEN CARVING BOX AND STUDS | FOAM BOARD AND NUTS | FOAM BOARD:-1)THICKNESS=12mm ; 2)LENGTH=9CM  NUTS:-DIA=6mm | 2 | CUTTING |
+| 11 | M5 BOLTS | ------ | 45mm | 25 | ------ |
+| 12 | NUTS | ------ | 6mm | 25 | ------ |
 
 ## 3D MODELL
 ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/SPRINT%201.png)
