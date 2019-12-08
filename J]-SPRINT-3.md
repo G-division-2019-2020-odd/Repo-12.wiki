@@ -1,3 +1,12 @@
 # SPRINT 3 PLANNING
 ## CIRCUIT DIAGRAM
 ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/FINAL%20CIRCUIT.png)
+
+## BILL OF MATERIALS:
+| SL.NO | PART NAME | MATERIAL WITH WHICH THE PART IS MADE | DESCRIPTION ABOUT PART | QUANTITY REQUIRED | FABRICATION PROCESS |
+|-------|-----------|--------------------------------------|------------------------|-------------------|---------------------------|
+| 1 | ARDUINO MEGA 2560 | ------- | ------- | 1 | ------ |
+| 2 | SERVO MOTOR | -------- | ------- | 1 | -------- |
+| 2 | DC GEARED MOTOR | -------- | 300 RPM | 1 | -------- |
+| 2 | DC GEARED MOTOR | -------- | 150 RPM | 1 | -------- |
+| 2 | DC GEARED MOTOR | -------- | 30 RPM | 1 | -------- |
