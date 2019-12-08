@@ -7,9 +7,9 @@
 # INTERACTION OF SUBSYSTEM:
 
 ## SUBSYSTEM INVOLVED:
-* Control unit
-* Carving unit
-* Movement unit
+* Movement unit (Sprint 1)
+* Carving unit (sprint 2)
+* Control unit (sprint 3)
 
 | SUB UNITS | FLOW | DESIGN UPLOAD | CARVING OPERATION | MOVEMENT | JUSTIFICATION |
 | --------- | ---- | ------------ | --------------- | -------- | ------------- |
