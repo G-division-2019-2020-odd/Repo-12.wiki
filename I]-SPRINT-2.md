@@ -19,6 +19,7 @@
 | 9 | SCREWS | ----- | --------- | 2 | ------- |
 | 10 | GEARED MOTOR | ------- | 30 RPM | 1 | ------ |
 | 11 | WAX HOLDERS | PVC HALLOW PIPE | INNER DIA OF 25mm ; LENGTH=7CM | 2 | ----- |
+| 12 | BEARINGS | -------- | INNER DIA=6mm ; OUTER DIA=13mm | 1 | ---___ |
 
 ## 3D MODELL
 ### CARVING UNIT WITHOUT BOX
