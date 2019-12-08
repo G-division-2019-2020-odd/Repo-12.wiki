@@ -11,6 +11,9 @@
 | 4 | DC GEARED MOTOR | ---- | 300 RPM | 1 | ----- |
 | 5 | CARVING TOOL | ---- | 4mm | 1 | ----- |
 | 6 | CARVING TOOL HOLDER | NYLON ROD | DIAMETER=20mm ; ONE DIA=4mm ; SHAFT DIA=6mm | 1 | LATHE MACHINE |
+| 7 | SERVO MOTOR | ------ | MG989G | 1 | ----- |
+| 8 | CONNECTOR FOR SERVO AND MOTOR PLACER | FOAM BOARD | THICKNESS=12mm ; LENGTH=6CM | 1 | CUTTING |
+| 9 | SCREWS | ----- | --------- | 2 | ------- |
 
 ## 3D MODELL
 ### CARVING UNIT WITHOUT BOX
