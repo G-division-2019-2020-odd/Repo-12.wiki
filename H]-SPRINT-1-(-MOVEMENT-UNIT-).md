@@ -23,6 +23,7 @@
 ![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/SPRINT%201.png)
 
 ## FLOWCHART:
+![](![](https://github.com/G-division-2019-2020-odd/Repo-12/blob/master/FUNCTION%20TREE.png))
 
 ## TESTING:
      TESTING IS DONE TO CHECK MOVEMENT OF CARVING BOX LEFT AND RIGHT BY GIVING CONNECTION TO 150 RPM MOTOR WHICH IS CONNECTED TO STUDS.
